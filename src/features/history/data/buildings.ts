@@ -41,7 +41,7 @@ export const HQ_BUILDINGS: HQBuilding[] = [
     no: '03',
     title: '虛擬病人診間',
     englishTitle: 'Virtual Patient Clinic',
-    description: '選擇病例，與虛擬標準化病人進行自由問診、追問、判讀檢驗並說明病情。',
+    description: '8 分鐘問診引導：依病人的回答決定下一題，練習先問什麼、為什麼先問，結束後回顧提問順序與時間。',
     icon: '🩺',
     route: '/history/clinic',
     status: 'open',
